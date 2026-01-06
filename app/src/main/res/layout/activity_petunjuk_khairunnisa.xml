@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PETUNJUK PENGGUNAAN"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#1976D2"
+            android:layout_gravity="center"
+            android:layout_marginBottom="24dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cara Menggunakan Aplikasi:"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#424242"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Klik tombol SIMULASI di menu utama"
+            android:textSize="14sp"
+            android:textColor="#616161"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2. Masukkan Nama Tamu"
+            android:textSize="14sp"
+            android:textColor="#616161"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="3. Pilih Jenis Kamar:\n   - Standard: Rp 300.000/malam\n   - Deluxe: Rp 500.000/malam\n   - Suite: Rp 800.000/malam"
+            android:textSize="14sp"
+            android:textColor="#616161"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="4. Masukkan Lama Menginap (dalam malam)"
+            android:textSize="14sp"
+            android:textColor="#616161"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="5. Masukkan Biaya Tambahan (laundry, room service, minibar, dll)"
+            android:textSize="14sp"
+            android:textColor="#616161"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="6. Klik tombol HITUNG TOTAL"
+            android:textSize="14sp"
+            android:textColor="#616161"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="7. Hasil perhitungan akan ditampilkan"
+            android:textSize="14sp"
+            android:textColor="#616161"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="24dp"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#E0E0E0"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Rumus Perhitungan:"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#424242"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total Bayar = (Tarif Kamar × Lama Menginap) + Biaya Tambahan"
+            android:textSize="14sp"
+            android:textColor="#43A047"
+            android:textStyle="bold"
+            android:background="#E8F5E9"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Contoh:\nKamar Deluxe (Rp 500.000) × 3 malam = Rp 1.500.000\nBiaya Tambahan = Rp 100.000\nTotal = Rp 1.600.000"
+            android:textSize="13sp"
+            android:textColor="#616161"
+            android:lineSpacingExtra="4dp"
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:elevation="2dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

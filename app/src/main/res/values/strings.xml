@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+<string name="app_name">SimulasiBillHotel</string>
+
+<string-array name="jenis_kamar">
+    <item>-- Pilih Jenis Kamar --</item>
+    <item>Standard (Rp 300.000/malam)</item>
+    <item>Deluxe (Rp 500.000/malam)</item>
+    <item>Suite (Rp 800.000/malam)</item>
+</string-array>
+</resources>
